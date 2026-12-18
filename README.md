@@ -40,7 +40,7 @@ Docker нужен для готового окружения с PCL и Python, �
 
 Установите Docker Desktop с Linux-контейнерами и запустите его. Скачайте репозиторий через Git или **Code → Download ZIP**. Перейдите в папку ROS_PR_4.
 
-Карта и запись загружаются отдельно из [папки на Яндекс Диске](https://disk.yandex.ru/d/S1QGsBossF0hYQ): `Town01.pcd` и `lesson.mcap`. Сохраните оба файла в `data/` без переименования. Файл `map_preview.npz` уже входит в репозиторий — скачивать его отдельно не нужно.
+Карта и запись хранятся в Git LFS. Выполните в папке репозитория git lfs pull, чтобы получить data/Town01.pcd и data/lesson.mcap. Резервный источник обоих файлов доступен по [ссылке преподавателя на Яндекс Диск](https://disk.yandex.ru/d/S1QGsBossF0hYQ). Контрольные суммы указаны в [data/SHA256SUMS.txt](data/SHA256SUMS.txt).
 
 В папке практики должны находиться `compose.yaml`, `student.py` и папка `data` с этими тремя файлами.
 
